@@ -1,27 +1,21 @@
-# ДЭ React: интеграция клиента с REST API
+# Магазин обуви
 
-Проект разделён на две папки:
+В папке `client` лежит сайт на React, в папке `server` сервер на Express и PostgreSQL.
 
-- `client` - React-приложение на Vite.
-- `server` - REST API на Express, Sequelize и PostgreSQL.
+## Как запустить
 
-## Запуск сервера
+1. Запустить PostgreSQL и создать базу `de_store`.
+2. В папке `server` скопировать `.env.example` в `.env` и вписать свои данные подключения.
+3. Установить зависимости и запустить сервер:
 
 ```bash
 cd server
 npm install
-```
-
-Создать базу `de_store` в PostgreSQL, скопировать `.env.example` в `.env` и указать данные подключения.
-
-```bash
 npm run seed
 npm run dev
 ```
 
-Сервер работает на `http://localhost:4000`.
-
-## Запуск клиента
+4. В другой папке запустить клиент:
 
 ```bash
 cd client
@@ -29,13 +23,15 @@ npm install
 npm run dev
 ```
 
-Клиент работает на `http://localhost:5173`, адрес API задаётся в `client/.env`:
+Сайт откроется на `http://localhost:5173`, сервер работает на `http://localhost:4000`.
+
+Адрес API указан в `client/.env`:
 
 ```text
 VITE_API_URL=http://localhost:4000/api
 ```
 
-## Тестовые логины
+## Логины
 
 | Логин | Роль |
 | --- | --- |
